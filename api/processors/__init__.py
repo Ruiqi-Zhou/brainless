@@ -1,0 +1,9 @@
+# 这里是一些预定义的处理器，项目可以根据实际需求引入
+
+from .processor_definitions import ProcessorDecoratorType, ProcessorGeneratorType
+from .json_api_processor import create_json_api_processor
+from .jwt_validate_processor import create_jwt_validate_processor
+from .pydantic_validate_processor import create_pydantic_validate_processor
+from .sql_db_processor import create_sql_db_processor
+from .dummy_reponse_processor import create_wrap_result_processor, create_unwrap_result_processor
+from .permission_dataset_processor import create_permission_dataset_processor
